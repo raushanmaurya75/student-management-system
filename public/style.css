@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px 25px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+h1 {
+  font-size: 22px;
+  margin: 0 0 10px;
+}
+
+h2 {
+  font-size: 17px;
+  margin: 20px 0 10px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 4px;
+  font-size: 14px;
+}
+
+input, select {
+  padding: 7px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+form input, form select {
+  width: 100%;
+}
+
+button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  background: #2f6fdd;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #255cb8;
+}
+
+.btn-small {
+  margin: 0 2px;
+  padding: 4px 10px;
+  font-size: 13px;
+}
+
+.btn-danger {
+  background: #d33;
+}
+
+.btn-danger:hover {
+  background: #b02020;
+}
+
+.error {
+  color: #d33;
+  margin: 8px 0;
+  min-height: 18px;
+  font-size: 14px;
+}
+
+.student-form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  align-items: end;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+  align-items: center;
+}
+
+.filters button {
+  margin-top: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 5px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  background: #eee;
+}
+
+tr:nth-child(even) {
+  background: #fafafa;
+}
